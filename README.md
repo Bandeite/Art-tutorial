@@ -15,3 +15,18 @@ these colors are represented based on segment from left to right. We will fill i
 <img width="1310" height="913" alt="image" src="https://github.com/user-attachments/assets/fcc9fe85-4ffb-4c9c-8ab3-d594f6b95978" />
 
 After applying this paint we will let it dry. Then we are going to mix the same paint and reapply to each respective segment. This results in an opaque coat over the hills with two distinct sections.
+
+# Tall Snowglobe Painting
+In our snow globe painting we are going to need a white canvas rounded on one side flat on the other, our paintbrushes, a pallet, our paint, water, glitter glue, tape, a cup, a pencil, a ruler, and a pallet knife. The colors we will be using include gold, silver, white, black, blue, and green, in addition to an acrylic paint set. Below is an image of most of the supplies including our acrylic paint set (note: we will not use all of these colors).
+<img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/198c87ee-0c43-421e-9878-3845a2792df5" />
+
+The first step is to tape around the edge where you want the glass of the snow globe to be and across the bottom where you would like the base of the snow globe to be. After taping the edges we will paint a layer of white, this will prevent future steps from bleeding under the tape edges.
+<img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/383561b7-9353-4cda-a32a-6e27e6d76d7d" />
+
+Once letting this layer dry we will mix our glitter glue which will act as our snow, I personally chose a chunck glitter so there will be size variations but any glitter that you choose will do. For a canvas of this size we will use 1 tablespoon of glitter to about 2 tablespoons of water. We will use our pallett knife to thuroghly mix this together until it is an even consistency, about the thickness of hair gel.
+<img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/278bb326-ed1a-475c-9ffa-7521a702db8e" />
+
+Using a wide paintbrush, in this case about 1 to 1.5 inches, and evenly apply to the canvas before allowing to dry.
+<img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/3f3f0e64-10ce-4ad9-b071-dec96b957000" />
+
+next we are going to measure our tree; I am making my tree about 7 inches tall and it is centered on the canvas at 6 inches. We will use 
