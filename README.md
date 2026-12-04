@@ -26,10 +26,10 @@ After applying this paint we will let it dry. Then we are going to mix the same 
 <img width="1206" height="913" alt="image" src="https://github.com/user-attachments/assets/5cf92a15-8e5d-41fa-850f-bde445e972ae" />
 
 We will then fill in the cactus, section 6, with our light green. There will be two coats of this.
-<img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/f2fd875d-10ea-407d-add3-8dc6a048142a" />
+<img width="1279" height="913" alt="image" src="https://github.com/user-attachments/assets/a1604298-74b7-48b6-b92b-e09b8b9aee38" />
 
 Finally to finish the painting we will add a shadow to the cactus with our phthalo green. We want to do this on the side facing away from the sun how a shadow would naturally land.
-<img width="729" height="913" alt="image" src="https://github.com/user-attachments/assets/2cb5f5f9-117a-49cc-beb7-7868b3abfd90" />
+<img width="1143" height="913" alt="image" src="https://github.com/user-attachments/assets/8f8e29c3-39b8-4c57-a37c-97f6c5886b5a" />
 
 
 
