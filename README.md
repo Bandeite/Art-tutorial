@@ -64,3 +64,7 @@ Once this dries we are going to use our fan brush to make the tree and branches,
 
 After letting the tree dry we will move on to adding our decorations, you can decorate however you want. I used the silver paint to make a garland and the gold paint with the gold glitter glue to make a globe tree topper. I also added dabs of blue, red, and yellow as ornaments with presents painted in light blue, phthalo blue, crimson, and a thinned out turquoise green. I lined the presents with the gold glitter glue and silver paint to act as ribbons. This is a picture while the painting is still wet but we are going to let it dry before the next step:
 <img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/31fb106b-3faa-4175-a37b-59498d234c7f" />
+
+The final step is to add the base and glass of our snow globe. for this we are going to use our 1/2 flat brush and paint the base of the snow globe the color you prefer, I chose Burnt Sienna. we will clean our brush and then mix some blue paint with some water to make a glaze, I used sky blue in a 16 to 1 ratio of water to paint. This is our final product:
+<img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/68870e60-02db-4d43-b30f-55049a399e71" />
+<img width="685" height="913" alt="image" src="https://github.com/user-attachments/assets/406dc5f2-1959-4edb-9731-3f5b27585b00" />
